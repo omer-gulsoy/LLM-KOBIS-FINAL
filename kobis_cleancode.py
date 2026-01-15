@@ -1529,7 +1529,7 @@ from groq import Groq
 import time
 
 # 👇 API ANAHTARINI TEKRAR BURAYA YAPIŞTIR
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "#YOUR_GROQ_API"
 
 print(f"🥊 RINGE ÇIKIYOR: GROQ CLOUD (Llama-3.3-70B - En Yeni)")
 print("="*60)
@@ -1910,7 +1910,7 @@ BASE = '/content/drive/MyDrive/projeler/KOBIS_CleanCode'
 DB_PATH = os.path.join(BASE, 'VectorDB_BGE_M3')
 
 # 👇 KENDİ API KEY'İNİ BURAYA YAPIŞTIRMAYI UNUTMA!
-GROQ_API_KEY = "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"
+GROQ_API_KEY = "#"
 
 print("\n🤖 MEGA KOBİS ASİSTANI BAŞLATILIYOR...")
 print("="*60)
@@ -2138,7 +2138,7 @@ from langchain_community.vectorstores import Chroma
 BASE = '/content/drive/MyDrive/projeler/KOBIS_CleanCode'
 DB_PATH = os.path.join(BASE, 'VectorDB_BGE_M3')
 EVAL_FILE = os.path.join(BASE, 'TestVerileri/eval_questions.txt')
-GROQ_API_KEY = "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" # Senin Keyin
+GROQ_API_KEY = "#" # Senin Keyin
 
 print("🧪 GERÇEK ZAMANLI PERFORMANS TESTİ BAŞLIYOR...")
 print("="*80)
