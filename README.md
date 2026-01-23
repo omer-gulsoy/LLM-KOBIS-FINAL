@@ -52,8 +52,8 @@ To run this project locally or on Colab:
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/omer-gulsoy/LLM-KOBIS-FINAL.git](https://github.com/omer-gulsoy/LLM-KOBIS-FINAL.git)
-    cd LLM-KOBIS-FINAL
+    git clone [https://github.com/omer-gulsoy/LLM-KOBIS.git](https://github.com/omer-gulsoy/LLM-KOBIS.git)
+    cd LLM-KOBIS
     ```
 
 2.  **Install dependencies:**
